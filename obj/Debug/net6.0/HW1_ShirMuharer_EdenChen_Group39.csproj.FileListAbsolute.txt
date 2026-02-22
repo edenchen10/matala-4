@@ -1,0 +1,177 @@
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\appsettings.json
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.staticwebassets.endpoints.json
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.exe
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.deps.json
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.runtimeconfig.json
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.pdb
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\Microsoft.OpenApi.dll
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.csproj.AssemblyReference.cache
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\rpswa.dswa.cache.json
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.AssemblyInfoInputs.cache
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.AssemblyInfo.cs
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.csproj.CoreCompileInputs.cache
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\rjimswa.dswa.cache.json
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\rjsmrazor.dswa.cache.json
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\rjsmcshtml.dswa.cache.json
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\scopedcss\bundle\HW1_ShirMuharer_EdenChen_Group39.styles.css
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\staticwebassets.build.json.cache
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_Shir.A6F2D965.Up2Date
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\refint\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.pdb
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.genruntimeconfig.cache
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\ref\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\Users\shirm\OneDrive\שולחן העבודה\אינטרנטיות 2\מטלות\מטלה 1\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.staticwebassets.runtime.json
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\appsettings.json
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.staticwebassets.runtime.json
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.staticwebassets.endpoints.json
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.exe
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.deps.json
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.runtimeconfig.json
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.pdb
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\Microsoft.OpenApi.dll
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.csproj.AssemblyReference.cache
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\rpswa.dswa.cache.json
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.AssemblyInfoInputs.cache
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.AssemblyInfo.cs
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.csproj.CoreCompileInputs.cache
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\rjimswa.dswa.cache.json
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\rjsmrazor.dswa.cache.json
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\rjsmcshtml.dswa.cache.json
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\scopedcss\bundle\HW1_ShirMuharer_EdenChen_Group39.styles.css
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\staticwebassets.build.json.cache
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_Shir.A6F2D965.Up2Date
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\refint\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.pdb
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.genruntimeconfig.cache
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Debug\net6.0\ref\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\bin\Debug\net6.0\appsettings.Development.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\bin\Debug\net6.0\appsettings.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.staticwebassets.runtime.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.exe
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.deps.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.runtimeconfig.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.pdb
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\bin\Debug\net6.0\Microsoft.OpenApi.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.csproj.AssemblyReference.cache
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.GeneratedMSBuildEditorConfig.editorconfig
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.AssemblyInfoInputs.cache
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.AssemblyInfo.cs
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.csproj.CoreCompileInputs.cache
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.MvcApplicationPartsAssemblyInfo.cs
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.MvcApplicationPartsAssemblyInfo.cache
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\staticwebassets.build.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\staticwebassets.development.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\staticwebassets\msbuild.HW1_ShirMuharer_EdenChen_Group39.Microsoft.AspNetCore.StaticWebAssets.props
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\staticwebassets\msbuild.build.HW1_ShirMuharer_EdenChen_Group39.props
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.HW1_ShirMuharer_EdenChen_Group39.props
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.HW1_ShirMuharer_EdenChen_Group39.props
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\staticwebassets.pack.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\scopedcss\bundle\HW1_ShirMuharer_EdenChen_Group39.styles.css
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_Shir.A6F2D965.Up2Date
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\refint\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.pdb
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.genruntimeconfig.cache
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 2 - מקורית עליה עובדת\obj\Debug\net6.0\ref\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\bin\Debug\net6.0\appsettings.Development.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\bin\Debug\net6.0\appsettings.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.staticwebassets.runtime.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.exe
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.deps.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.runtimeconfig.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.pdb
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\bin\Debug\net6.0\Microsoft.OpenApi.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.csproj.AssemblyReference.cache
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.GeneratedMSBuildEditorConfig.editorconfig
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.AssemblyInfoInputs.cache
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.AssemblyInfo.cs
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.csproj.CoreCompileInputs.cache
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.MvcApplicationPartsAssemblyInfo.cs
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.MvcApplicationPartsAssemblyInfo.cache
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\staticwebassets.build.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\staticwebassets.development.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\staticwebassets\msbuild.HW1_ShirMuharer_EdenChen_Group39.Microsoft.AspNetCore.StaticWebAssets.props
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\staticwebassets\msbuild.build.HW1_ShirMuharer_EdenChen_Group39.props
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.HW1_ShirMuharer_EdenChen_Group39.props
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.HW1_ShirMuharer_EdenChen_Group39.props
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\staticwebassets.pack.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\scopedcss\bundle\HW1_ShirMuharer_EdenChen_Group39.styles.css
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_Shir.A6F2D965.Up2Date
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\refint\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.pdb
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.genruntimeconfig.cache
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Debug\net6.0\ref\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.csproj.AssemblyReference.cache
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.GeneratedMSBuildEditorConfig.editorconfig
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.AssemblyInfoInputs.cache
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.AssemblyInfo.cs
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.csproj.CoreCompileInputs.cache
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.MvcApplicationPartsAssemblyInfo.cs
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.MvcApplicationPartsAssemblyInfo.cache
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\refint\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.pdb
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\bin\Debug\net6.0\appsettings.Development.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\bin\Debug\net6.0\appsettings.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.staticwebassets.runtime.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.exe
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.deps.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.runtimeconfig.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\bin\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.pdb
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\bin\Debug\net6.0\Microsoft.OpenApi.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\bin\Debug\net6.0\System.Data.SqlClient.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\staticwebassets.build.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\staticwebassets.development.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\staticwebassets\msbuild.HW1_ShirMuharer_EdenChen_Group39.Microsoft.AspNetCore.StaticWebAssets.props
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\staticwebassets\msbuild.build.HW1_ShirMuharer_EdenChen_Group39.props
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.HW1_ShirMuharer_EdenChen_Group39.props
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.HW1_ShirMuharer_EdenChen_Group39.props
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\staticwebassets.pack.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\scopedcss\bundle\HW1_ShirMuharer_EdenChen_Group39.styles.css
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\HW1_Shir.A6F2D965.Up2Date
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\HW1_ShirMuharer_EdenChen_Group39.genruntimeconfig.cache
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 4 - סופית\obj\Debug\net6.0\ref\HW1_ShirMuharer_EdenChen_Group39.dll

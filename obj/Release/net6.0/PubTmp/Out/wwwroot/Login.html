@@ -1,0 +1,99 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>User Login</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link href="StyleSheet.css" rel="stylesheet" />
+    <script src="JavaScript.js"></script>
+    <script src="sweetalert.min.js"></script>
+
+    <script>
+        $(document).ready(function () {
+
+            $("#form1").submit(loginFunc);
+        });
+
+        function loginFunc() {
+            let userToLogin = {
+                Id: 0,              // זמני בלבד, לא נשמר בשרת
+                Name: "",           
+                Email: $("#Email").val(),
+                Password: $("#Password").val(),
+                Active: true       
+            };
+
+            let api = "https://proj.ruppin.ac.il/igroup39/test2/tar1/api/Users/Login";
+
+            ajaxCall("POST", api, JSON.stringify(userToLogin), successCB, errorCB);
+
+            return false; // מונע מהדף להתרענן ולשגיאה "להיעלם"
+        }
+
+        function successCB(user) {
+            if (user) {
+
+                localStorage.setItem("loggedInUserName", user.name);
+                localStorage.setItem("loggedInUserEmail", user.email);
+                localStorage.setItem("loggedInUserId", user.id);
+                localStorage.setItem("loggedInUserPassword", user.password);
+
+                swal("Login Successful!", "Welcome, " + user.name, "success")
+                    .then(() => {
+                        window.location.href = "index.html"; // מעבר לדף הבית
+                    });
+            } else {
+                swal("Login Failed", "User not found or incorrect password. Please check your details or register.", "error");
+            }
+        }
+
+        function errorCB(err) {
+            swal("Server Error", "Something went wrong with the connection. Please try again later.", "error");
+
+        }
+
+    </script>
+</head>
+<body>
+    <div class="text-center">
+        <h1>Welcome Back</h1>
+        <p class="subtitle">Please sign in to your account</p>
+    </div>
+
+    <div class="login-box">
+        <form id="form1">
+            <div class="form-group">
+                <label for="Email">Email</label>
+                <input type="email"
+                       id="Email"
+                       name="Email"
+                       placeholder="Enter your email here" />
+            </div>
+
+            <div class="form-group">
+                <label for="Password">Password</label>
+                <input type="password"
+                       id="Password"
+                       name="Password"
+                       placeholder="Please enter password" />
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Submit
+            </button>
+        </form>
+
+        <div class="register-box text-center">
+            <p>Don’t have an account?</p>
+            <a href="Registration.html" class="btn btn-success">Register</a>
+        </div>
+        <div class="text-center mt-3">
+            <a href="index.html" class="text-muted" style="text-decoration: none;">
+                ← Continue as Guest (View menu only)
+            </a>
+        </div>
+    </div>
+
+
+</body>
+</html>

@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|c:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\wwwroot\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|solutionrelative:wwwroot\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|c:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\wwwroot\\stylesheet.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|solutionrelative:wwwroot\\stylesheet.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|c:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|c:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|c:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\wwwroot\\db example.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|solutionrelative:wwwroot\\db example.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|c:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|solutionrelative:wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|c:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\controllers\\mealscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|solutionrelative:controllers\\mealscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|c:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\wwwroot\\javascript.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|solutionrelative:wwwroot\\javascript.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|c:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\models\\meal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|solutionrelative:models\\meal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|c:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\hw1_shirmuharer_edenchen_group39.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5E71FD38-690F-4890-8185-E543E165BFE4}|HW1_ShirMuharer_EdenChen_Group39.csproj|solutionrelative:hw1_shirmuharer_edenchen_group39.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAkwBYAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:19:16.687Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DB Example.html",
+              "DocumentMoniker": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\wwwroot\\DB Example.html",
+              "RelativeDocumentMoniker": "wwwroot\\DB Example.html",
+              "ToolTip": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\wwwroot\\DB Example.html",
+              "RelativeToolTip": "wwwroot\\DB Example.html",
+              "ViewState": "AQIAAFMAAAAAAAAAAAAqwGAAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-27T18:36:51.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "JavaScript.js",
+              "DocumentMoniker": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\wwwroot\\JavaScript.js",
+              "RelativeDocumentMoniker": "wwwroot\\JavaScript.js",
+              "ToolTip": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\wwwroot\\JavaScript.js",
+              "RelativeToolTip": "wwwroot\\JavaScript.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAAAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-27T18:38:43.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StyleSheet.css",
+              "DocumentMoniker": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\wwwroot\\StyleSheet.css",
+              "RelativeDocumentMoniker": "wwwroot\\StyleSheet.css",
+              "ToolTip": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\wwwroot\\StyleSheet.css",
+              "RelativeToolTip": "wwwroot\\StyleSheet.css",
+              "ViewState": "AQIAAHAAAAAAAAAAAAAkwI0AAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-27T18:12:18.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "wwwroot\\index.html",
+              "ToolTip": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\wwwroot\\index.html",
+              "RelativeToolTip": "wwwroot\\index.html",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-27T18:06:47.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.html",
+              "DocumentMoniker": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\wwwroot\\Login.html",
+              "RelativeDocumentMoniker": "wwwroot\\Login.html",
+              "ToolTip": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\wwwroot\\Login.html*",
+              "RelativeToolTip": "wwwroot\\Login.html*",
+              "ViewState": "AQIAADgAAAAAAAAAAAAiwD0AAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-27T17:34:31.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
+              "ToolTip": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Controllers\\UsersController.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAACUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:19:02.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Meal.cs",
+              "DocumentMoniker": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\Models\\Meal.cs",
+              "RelativeDocumentMoniker": "Models\\Meal.cs",
+              "ToolTip": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\Models\\Meal.cs",
+              "RelativeToolTip": "Models\\Meal.cs",
+              "ViewState": "AQIAAFIAAAAAAAAAAAAAAGcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:47:14.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MealsController.cs",
+              "DocumentMoniker": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\Controllers\\MealsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MealsController.cs",
+              "ToolTip": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\Controllers\\MealsController.cs",
+              "RelativeToolTip": "Controllers\\MealsController.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:48:50.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HW1_ShirMuharer_EdenChen_Group39.csproj",
+              "DocumentMoniker": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\HW1_ShirMuharer_EdenChen_Group39.csproj",
+              "RelativeDocumentMoniker": "HW1_ShirMuharer_EdenChen_Group39.csproj",
+              "ToolTip": "C:\\\u05EA\u05D5\u05D0\u05E8 \u05D4\u05E0\u05D3\u05E1\u05EA \u05EA\u05E2\u05E9\u05D9\u05D4 \u05D5\u05E0\u05D9\u05D4\u05D5\u05DC\\\u05E9\u05E0\u05D4 \u05D3\\\u05D0\u05D9\u05E0\u05D8\u05E8\u05E0\u05D8\u05D9\u05D5\u05EA 2\\\u05D4\u05D2\u05E9\u05EA \u05DE\u05D8\u05DC\u05D5\u05EA\\\u05DE\u05D8\u05DC\u05D4 2 - \u05DE\u05E7\u05D5\u05E8\u05D9\u05EA \u05E2\u05DC\u05D9\u05D4 \u05E2\u05D5\u05D1\u05D3\u05EA\\HW1_ShirMuharer_EdenChen_Group39.csproj",
+              "RelativeToolTip": "HW1_ShirMuharer_EdenChen_Group39.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-24T17:46:37.161Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

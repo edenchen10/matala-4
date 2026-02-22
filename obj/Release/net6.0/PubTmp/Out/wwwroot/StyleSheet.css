@@ -1,0 +1,143 @@
+﻿/* שימוש בפונט Poppins כמו בעיצוב הקודם */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* כותרות */
+.text-center {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #2d3436;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+    h1::after {
+        content: '';
+        display: block;
+        width: 50%;
+        height: 4px;
+        background: #ff7675;
+        margin: 10px auto 0;
+        border-radius: 2px;
+    }
+
+.subtitle {
+    color: #636e72;
+    font-size: 1rem;
+    margin-top: 5px;
+}
+
+/* תיבת ההתחברות - בסגנון ה-Meal Card */
+.login-box {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 400px;
+    transition: transform 0.3s ease;
+}
+
+    .login-box:hover {
+        transform: translateY(-5px);
+    }
+
+/* עיצוב השדות */
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #2d3436;
+    font-size: 0.9rem;
+}
+
+input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #eee;
+    border-radius: 12px;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    box-sizing: border-box; /* מבטיח שהפדינג לא יחרוג מהרוחב */
+}
+
+    input:focus {
+        outline: none;
+        border-color: #ff7675;
+        box-shadow: 0 0 8px rgba(255, 118, 117, 0.1);
+    }
+
+/* כפתורים - העתקה מהעיצוב הקודם */
+.btn {
+    display: inline-block;
+    width: 100%;
+    border-radius: 50px;
+    padding: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: none;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: #ff7675;
+    color: white;
+    box-shadow: 0 4px 15px rgba(255, 118, 117, 0.4);
+    margin-top: 10px;
+}
+
+    .btn-primary:hover {
+        background-color: #d63031;
+        transform: scale(1.02);
+    }
+
+/* תיבת ההרשמה למטה */
+.register-box {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+    .register-box p {
+        color: #636e72;
+        font-size: 0.9rem;
+        margin-bottom: 15px;
+    }
+
+.btn-success {
+    background-color: rgba(85, 239, 196, 0.15);
+    border: 1px solid #55efc4;
+    color: #00b894;
+}
+
+    .btn-success:hover {
+        background-color: #00b894;
+        color: white;
+    }

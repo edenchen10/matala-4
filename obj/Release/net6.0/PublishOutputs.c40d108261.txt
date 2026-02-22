@@ -1,0 +1,11 @@
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Release\net6.0\PubTmp\Out\HW1_ShirMuharer_EdenChen_Group39.exe
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Release\net6.0\PubTmp\Out\appsettings.Development.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Release\net6.0\PubTmp\Out\appsettings.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Release\net6.0\PubTmp\Out\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Release\net6.0\PubTmp\Out\HW1_ShirMuharer_EdenChen_Group39.deps.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Release\net6.0\PubTmp\Out\HW1_ShirMuharer_EdenChen_Group39.runtimeconfig.json
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Release\net6.0\PubTmp\Out\HW1_ShirMuharer_EdenChen_Group39.pdb
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Release\net6.0\PubTmp\Out\Microsoft.OpenApi.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Release\net6.0\PubTmp\Out\Swashbuckle.AspNetCore.Swagger.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Release\net6.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\תואר הנדסת תעשיה וניהול\שנה ד\אינטרנטיות 2\הגשת מטלות\מטלה 3 - מקורית עליה עובדת\obj\Release\net6.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerUI.dll

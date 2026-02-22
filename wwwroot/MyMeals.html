@@ -1,0 +1,274 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cart</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+      
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa; 
+            color: #333;
+        }
+
+        h1 {
+            color: #2d3436;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 40px;
+            position: relative;
+            display: inline-block;
+        }
+
+            h1::after {
+                content: '';
+                display: block;
+                width: 50%;
+                height: 4px;
+                background: #ff7675;
+                margin: 10px auto 0;
+                border-radius: 2px;
+            }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .meal-card {
+            border: none;
+            border-radius: 20px; 
+            background: #fff;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05); 
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+
+            .meal-card:hover {
+                transform: translateY(-10px); 
+                box-shadow: 0 15px 30px rgba(0,0,0,0.15); 
+            }
+
+            .meal-card img {
+                height: 220px;
+                object-fit: cover;
+                border-bottom: 5px solid #ff7675; 
+            }
+
+        .card-body {
+            padding: 25px;
+        }
+
+        .card-title {
+            font-weight: 600;
+            color: #2d3436;
+            font-size: 1.25rem;
+            margin-bottom: 15px;
+        }
+
+        .card-text {
+            color: #636e72;
+            font-size: 0.95rem;
+        }
+
+        .badge {
+            padding: 8px 12px;
+            border-radius: 50px; 
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+
+            .badge.bg-primary {
+                background-color: #ffeaa7 !important; 
+                color: #d35400;
+            }
+
+            .badge.bg-secondary {
+                background-color: #dfe6e9 !important; 
+                color: #2d3436;
+            }
+
+        .btn {
+            border-radius: 50px;
+            padding: 10px 25px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            transition: all 0.3s;
+        }
+
+        .btn-primary {
+            background-color: #ff7675;
+            border-color: #ff7675;
+            box-shadow: 0 4px 15px rgba(255, 118, 117, 0.4);
+        }
+
+            .btn-primary:hover {
+                background-color: #d63031;
+                border-color: #d63031;
+                transform: scale(1.05);
+            }
+
+        .btn-secondary {
+            background-color: #636e72;
+            border-color: #636e72;
+        }
+
+        .btn-success {
+            background-color: #55efc4;
+            border-color: #55efc4;
+            color: #00b894; 
+            background-color: rgba(85, 239, 196, 0.2);
+        }
+
+            .btn-success:hover {
+                background-color: #00b894;
+                color: white;
+            }
+
+        .btn-danger {
+            background-color: #fff;
+            color: #ff7675;
+            border: 2px solid #ff7675;
+        }
+
+            .btn-danger:hover {
+                background-color: #ff7675;
+                color: white;
+            }
+
+        .input-group .form-control, .input-group .form-select {
+            border-radius: 50px 0 0 50px;
+            border: 2px solid #dfe6e9;
+            padding: 12px 20px;
+        }
+
+        .input-group .btn {
+            border-radius: 0 50px 50px 0;
+        }
+
+        .input-group .form-control:focus, .input-group .form-select:focus {
+            box-shadow: none;
+            border-color: #ff7675;
+        }
+
+        #noMealsMsg {
+            background-color: #fff3cd;
+            border: none;
+            color: #856404;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+    </style>
+</head>
+<body class="container py-4">
+
+    <h1 class="text-center mb-4">My Meals Cart</h1>
+
+    <div class="row mb-4 justify-content-center">
+        <div class="col-md-8 text-center">
+            <a href="index.html" class="btn btn-secondary mb-3">Back to Menu</a>
+
+            <div class="input-group">
+                <input type="text" id="searchInput" class="form-control" placeholder="Search meal by name...">
+                <button class="btn btn-primary" id="searchBtn">Search</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="myMealsContainer" class="row row-cols-1 row-cols-md-3 g-4"></div>
+    <div id="noMealsMsg" class="alert alert-warning text-center mt-3" style="display:none;">No meals found.</div>
+
+    <script>
+        const BASE_URL = "https://proj.ruppin.ac.il/igroup39/test2/tar1/api";
+
+        $(document).ready(function () {
+            const userId = localStorage.getItem("loggedInUserId");
+            if (!userId) {
+                alert("Please log in first!");
+                window.location.href = "Login.html";
+                return;
+            }
+
+            getMeals();
+
+            $("#searchInput").on('input', function () { getMeals(); });
+            $("#searchBtn").click(function () { getMeals(); });
+
+            function getMeals() {
+                let nameVal = $("#searchInput").val().toLowerCase();
+
+                // *** מביאה רק את הארוחות של המשתמש ***
+                $.ajax({
+                    url: BASE_URL + "/Users/GetUserMeals/" + userId,
+                    type: "GET",
+                    success: function (data) {
+                        // סינון לפי שם בצד לקוח
+                        if (nameVal) {
+                            data = data.filter(m => (m.name || m.Name || "").toLowerCase().includes(nameVal));
+                        }
+                        renderMeals(data);
+                    },
+                    error: function () { alert("Error loading meals"); }
+                });
+            }
+
+            window.deleteMeal = function (id) {
+                if (!confirm("Remove this meal from your list?")) return;
+
+                // *** מסירה רק מהרשימה של המשתמש ***
+                $.ajax({
+                    url: BASE_URL + "/Users/RemoveMealFromUser/" + userId + "/" + id,
+                    type: "DELETE",
+                    success: function () {
+                        alert("Meal removed from your list!");
+                        getMeals();
+                    },
+                    error: function () { alert("Error removing meal"); }
+                });
+            }
+
+            function renderMeals(meals) {
+                $("#myMealsContainer").empty();
+                $("#noMealsMsg").hide();
+
+                if (!meals || meals.length === 0) {
+                    $("#noMealsMsg").show();
+                    return;
+                }
+
+                meals.forEach(meal => {
+                    let id = meal.id || meal.Id;
+                    let name = meal.name || meal.Name;
+                    let category = meal.category || meal.Category;
+                    let area = meal.area || meal.Area || "General";
+                    let image = meal.image || meal.Image;
+
+                    let cardHtml = `
+                        <div class="col">
+                            <div class="card h-100 meal-card shadow-sm">
+                                <img src="${image}" class="card-img-top" alt="${name}">
+                                <div class="card-body">
+                                    <h5 class="card-title">${name}</h5>
+                                    <div class="mb-2">
+                                        <span class="badge bg-primary">${category}</span>
+                                        <span class="badge bg-secondary">${area}</span>
+                                    </div>
+                                    <button class="btn btn-danger w-100 mt-3" onclick="deleteMeal(${id})">REMOVE FROM MY LIST</button>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    $("#myMealsContainer").append(cardHtml);
+                });
+            }
+        });
+    </script>
+</body>
+</html>

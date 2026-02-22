@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\HW1_ShirMuharer_EdenChen_Group39.props" />
+</Project>

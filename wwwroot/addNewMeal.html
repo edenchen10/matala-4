@@ -1,0 +1,145 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Add New Meal</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link href="StyleSheet.css" rel="stylesheet" />
+    <script src="JavaScript.js"></script>
+    <script src="sweetalert.min.js"></script>
+
+    <script>
+        $(document).ready(function () {
+            // בודקים אם יש שם משתמש שמור בזיכרון
+            let loggedInUser = localStorage.getItem("loggedInUserName");
+
+            if (!loggedInUser) {
+                // אם אין משתמש - מקפיצים הודעה ומעבירים לדף התחברות
+                alert("Access Denied! Please log in first.");
+                window.location.href = "login.html";
+                return;
+            }
+            $("#newMealForm").submit(addMealFunc);
+        });
+
+        function addMealFunc() {
+            $("input, textarea, select").css("border", "");
+
+            const meal = {
+                Id: parseInt($("#Id").val()),
+                Name: $("#Name").val(),
+                Category: $("#Category").val(),
+                Instructions: $("#Instructions").val().trim(),
+                Image: $("#Image").val(),
+                IngredientsText: $("#Ingredients").val()
+            };
+
+            if (isNaN(meal.Id) || meal.Id <= 0) {
+                $("#Id").css("border", "2px solid red").focus();
+                swal("Error", "Valid ID is required", "error");
+                return false;
+            }
+
+            if (!meal.Name) {
+                $("#Name").css("border", "2px solid red").focus();
+                swal("Error", "Name is required", "error");
+                return false;
+            }
+
+            if (!meal.Category) {
+                $("#Category").css("border", "2px solid red").focus();
+                swal("Error", "Category is required", "error");
+                return false;
+            }
+
+            if (meal.Instructions.length < 10 || meal.Instructions.length > 500) {
+                $("#Instructions").css("border", "2px solid red").focus();
+                swal("Error", "Instructions must be 10-500 chars", "error");
+                return false;
+            }
+
+            if (!meal.Image) {
+                $("#Image").css("border", "2px solid red").focus();
+                swal("Error", "Image link is required", "error");
+                return false;
+            }
+
+            // המרת מרכיבים
+            let ingredientsArray = meal.IngredientsText ? meal.IngredientsText.split(',').map(i => i.trim()) : [];
+
+            let finalMeal = {
+                Id: meal.Id,
+                Name: meal.Name,
+                Category: meal.Category,
+                Area: $("#Area").val(),
+                Instructions: meal.Instructions,
+                Image: meal.Image,
+                Video: $("#Video").val(),
+                Source: $("#Source").val(),
+                Ingredients: ingredientsArray
+            };
+
+            let api = "https://proj.ruppin.ac.il/igroup39/test2/tar1/api/Meals"
+            ajaxCall("POST", api, JSON.stringify(finalMeal), postMealSuccessCB, postMealErrorCB);
+
+            return false;
+        }
+    </script>
+</head>
+<body>
+    <div class="text-center">
+        <h1>Add New Meal</h1>
+    </div>
+
+    <div class="container">
+        <form id="newMealForm" novalidate>
+            <div class="form-group">
+                <label for="Id"><span class="red-star">★ </span>ID</label>
+                <input type="number" class="form-control" id="Id" placeholder="Enter your ID" required="">
+            </div>
+            <div class="form-group">
+                <label for="Name"><span class="red-star">★ </span>Name</label>
+                <input type="text" class="form-control" id="Name" placeholder="Enter your name" required="">
+            </div>
+            <div class="form-group">
+                <label for="Category"><span class="red-star">★ </span>Category</label>
+                <input type="text" class="form-control" id="Category" placeholder="Enter category (e.g. Beef, Vegan)" required>
+            </div>
+
+            <div class="form-group">
+                <label for="Area">Area</label>
+                <input type="text" class="form-control" id="Area" placeholder="Area">
+            </div>
+
+            <div class="form-group">
+                <label for="Instructions">Instructions</label>
+                <textarea class="form-control" id="Instructions"
+                          placeholder="Enter instructions (10-500 chars)..."
+                          minlength="10" maxlength="500" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="Image">Image</label>
+                <input type="text" class="form-control" id="Image" placeholder="Image">
+            </div>
+
+            <div class="form-group">
+                <label for="Video">Video</label>
+                <input type="text" class="form-control" id="Video" placeholder="Video">
+            </div>
+
+            <div class="form-group">
+                <label for="Source">Source</label>
+                <input type="text" class="form-control" id="Source" placeholder="Source">
+            </div>
+
+            <div class="form-group">
+                <label for="Ingredients">Ingredients</label>
+                <input type="text" class="form-control" id="Ingredients" placeholder="Tomato, Onion, Garlic...">
+            </div>
+
+            <input type="submit" value="Submit BTN">
+        </form>
+    </div>
+</body>
+</html>

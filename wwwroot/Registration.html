@@ -1,0 +1,107 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Registration</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link href="StyleSheet.css" rel="stylesheet" />
+    <script src="JavaScript.js"></script>
+    <script src="sweetalert.min.js"></script>
+
+    <script>
+        $(document).ready(function () {
+
+            $("#RForm").submit(registerFunc);
+        });
+
+        function registerFunc() {
+
+            const name = $("#Name").val();
+            const password = $("#Password").val();
+            const nameRegex = /^[A-Za-z]{2,}$/;
+            if (!nameRegex.test(name)) {
+                swal("Invalid Name", "Name must contain only letters and be at least 2 characters long.", "warning");
+                return false;
+            }
+
+            const passwordRegex = /^(?=.*[A-Z])(?=.*\d).{8,}$/;
+
+            if (!passwordRegex.test(password)) {
+                swal("Weak Password", "Password must be at least 8 characters long, include at least one number and one uppercase letter.", "warning");
+                return false;
+            }
+
+            let userToResiter = {
+                Id: parseInt($("#Id").val()),
+                Name: $("#Name").val(),
+                Email: $("#Email").val(),
+                Password: $("#Password").val(),
+                Active: $("#Active").val() === "True"
+            };
+
+            let api = "https://proj.ruppin.ac.il/igroup39/test2/tar1/api/Users/Register";
+
+            ajaxCall("POST", api, JSON.stringify(userToResiter), successCB, errorCB);
+
+            return false; // מונע מהדף להתרענן ולשגיאה "להיעלם"
+        }
+
+        function successCB(user) {
+            if (user) {
+
+                localStorage.setItem("loggedInUserName", user.name);
+                localStorage.setItem("loggedInUserEmail", user.email);
+
+                swal("Successful Registration!", "Welcome, " + user.name + "! You can now log in with your credentials.", "success").then(() => {
+                    window.location.href = "Login.html";
+                });
+            } else {
+                swal("Registration Failed", "This email is already registered or some details are invalid. Please try again.", "error");
+            }
+        }
+
+        function errorCB(err) {
+            swal("Server Error", "Something went wrong with the connection. Please try again later.", "error");
+        }
+
+    </script>
+
+</head>
+<body>
+    <div class="text-center">
+        <h1>Registration</h1>
+    </div>
+
+    <div class="container">
+        <form id="RForm">
+            <div class="form-group">
+                <label for="Id"><span class="red-star">★ </span>ID</label>
+                <input type="number" class="form-control" id="Id" placeholder="Enter your ID" required="">
+            </div>
+            <div class="form-group">
+                <label for="Name"><span class="red-star">★ </span>Name</label>
+                <input type="text" class="form-control" id="Name" placeholder="Enter your name" required="">
+            </div>
+            <div class="form-group">
+                <label for="Email"><span class="red-star">★ </span>Email</label>
+                <input type="email" class="form-control" id="Email" placeholder="Enter your email" required="">
+            </div>
+
+            <div class="form-group">
+                <label for="Password"><span class="red-star">★ </span>Password</label>
+                <input type="Password" class="form-control" id="Password" placeholder="Enter your password" required="">
+            </div>
+
+            <div class="form-group">
+                <label for="Active"> Active</label>
+                <select id="Active">
+                    <option value="True" selected>True</option>
+                    <option value="False">False</option>
+                </select>
+            </div>
+
+            <input type="submit" value="Submit BTN">
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,61 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\תואר הנדסת תעשיה וניהול\\שנה ד\\אינטרנטיות 2\\הגשת מטלות\\מטלה 4 - סופית\\wwwroot\\JavaScript.js",
+      "PackagePath": "staticwebassets\\JavaScript.js"
+    },
+    {
+      "Id": "C:\\תואר הנדסת תעשיה וניהול\\שנה ד\\אינטרנטיות 2\\הגשת מטלות\\מטלה 4 - סופית\\wwwroot\\LoadMealsData.html",
+      "PackagePath": "staticwebassets\\LoadMealsData.html"
+    },
+    {
+      "Id": "C:\\תואר הנדסת תעשיה וניהול\\שנה ד\\אינטרנטיות 2\\הגשת מטלות\\מטלה 4 - סופית\\wwwroot\\Login.html",
+      "PackagePath": "staticwebassets\\Login.html"
+    },
+    {
+      "Id": "C:\\תואר הנדסת תעשיה וניהול\\שנה ד\\אינטרנטיות 2\\הגשת מטלות\\מטלה 4 - סופית\\wwwroot\\MyMeals.html",
+      "PackagePath": "staticwebassets\\MyMeals.html"
+    },
+    {
+      "Id": "C:\\תואר הנדסת תעשיה וניהול\\שנה ד\\אינטרנטיות 2\\הגשת מטלות\\מטלה 4 - סופית\\wwwroot\\Registration.html",
+      "PackagePath": "staticwebassets\\Registration.html"
+    },
+    {
+      "Id": "C:\\תואר הנדסת תעשיה וניהול\\שנה ד\\אינטרנטיות 2\\הגשת מטלות\\מטלה 4 - סופית\\wwwroot\\StyleSheet.css",
+      "PackagePath": "staticwebassets\\StyleSheet.css"
+    },
+    {
+      "Id": "C:\\תואר הנדסת תעשיה וניהול\\שנה ד\\אינטרנטיות 2\\הגשת מטלות\\מטלה 4 - סופית\\wwwroot\\addNewMeal.html",
+      "PackagePath": "staticwebassets\\addNewMeal.html"
+    },
+    {
+      "Id": "C:\\תואר הנדסת תעשיה וניהול\\שנה ד\\אינטרנטיות 2\\הגשת מטלות\\מטלה 4 - סופית\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\תואר הנדסת תעשיה וניהול\\שנה ד\\אינטרנטיות 2\\הגשת מטלות\\מטלה 4 - סופית\\wwwroot\\meals_250_MealsDB.json",
+      "PackagePath": "staticwebassets\\meals_250_MealsDB.json"
+    },
+    {
+      "Id": "C:\\תואר הנדסת תעשיה וניהול\\שנה ד\\אינטרנטיות 2\\הגשת מטלות\\מטלה 4 - סופית\\wwwroot\\sweetalert.min.js",
+      "PackagePath": "staticwebassets\\sweetalert.min.js"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.HW1_ShirMuharer_EdenChen_Group39.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.build.HW1_ShirMuharer_EdenChen_Group39.props",
+      "PackagePath": "build\\HW1_ShirMuharer_EdenChen_Group39.props"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.buildMultiTargeting.HW1_ShirMuharer_EdenChen_Group39.props",
+      "PackagePath": "buildMultiTargeting\\HW1_ShirMuharer_EdenChen_Group39.props"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.buildTransitive.HW1_ShirMuharer_EdenChen_Group39.props",
+      "PackagePath": "buildTransitive\\HW1_ShirMuharer_EdenChen_Group39.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,11 @@
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Release\net6.0\PubTmp\Out\HW1_ShirMuharer_EdenChen_Group39.exe
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Release\net6.0\PubTmp\Out\appsettings.Development.json
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Release\net6.0\PubTmp\Out\appsettings.json
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Release\net6.0\PubTmp\Out\HW1_ShirMuharer_EdenChen_Group39.dll
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Release\net6.0\PubTmp\Out\HW1_ShirMuharer_EdenChen_Group39.deps.json
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Release\net6.0\PubTmp\Out\HW1_ShirMuharer_EdenChen_Group39.runtimeconfig.json
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Release\net6.0\PubTmp\Out\HW1_ShirMuharer_EdenChen_Group39.pdb
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Release\net6.0\PubTmp\Out\Microsoft.OpenApi.dll
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Release\net6.0\PubTmp\Out\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Release\net6.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\shirm\OneDrive\שולחן העבודה\HW2_ShirMuharer_EdenChen_Group39\HW1_ShirMuharer_EdenChen_Group39\obj\Release\net6.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerUI.dll
